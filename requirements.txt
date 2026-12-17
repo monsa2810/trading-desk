@@ -1,0 +1,17 @@
+# Core
+pyqt6>=6.6.0
+pyqtgraph>=0.13.0
+pandas>=2.1.0
+numpy>=1.26.0
+requests>=2.31.0
+
+# Optional: Yahoo Finance
+yfinance>=0.2.40
+
+# Testing
+pytest>=7.4.0
+pytest-qt>=4.2.0
+
+# Dev (optional)
+black>=23.0.0
+ruff>=0.1.0
